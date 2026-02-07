@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jing Zhang - AI Hardware System & Infrastructure Engineer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(to bottom right, #f8fafc, #e2e8f0);
+            min-height: 100vh;
+            padding: 1.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem 3rem;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #4f46e5 100%);
+            color: white;
+            padding: 3rem;
+            border-radius: 1rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            margin-bottom: 2rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            letter-spacing: -0.025em;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+            opacity: 0.95;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            font-size: 1.125rem;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: opacity 0.2s;
+        }
+
+        .contact-info a:hover {
+            opacity: 0.8;
+        }
+
+        .contact-info svg {
+            width: 1.25rem;
+            height: 1.25rem;
+        }
+
+        /* Sections */
+        section {
+            background: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            font-size: 1.875rem;
+            font-weight: 700;
+            color: #4f46e5;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #4f46e5;
+        }
+
+        .summary {
+            font-size: 1.125rem;
+            line-height: 1.75;
+            color: #374151;
+        }
+
+        /* Expertise Grid */
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .expertise-item {
+            background: linear-gradient(to right, #eef2ff, #ede9fe);
+            padding: 1rem 1.25rem;
+            border-left: 4px solid #4f46e5;
+            border-radius: 0.5rem;
+            font-weight: 500;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .expertise-item:hover {
+            transform: translateX(4px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Skills */
+        .skill-item {
+            margin-bottom: 1rem;
+            padding: 1rem 1.25rem;
+            background: #f9fafb;
+            border-radius: 0.5rem;
+        }
+
+        .skill-item strong {
+            color: #4f46e5;
+            font-size: 1.125rem;
+            display: inline-block;
+            min-width: 180px;
+        }
+
+        /* Experience */
+        .job {
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .job:last-child {
+            border-bottom: none;
+        }
+
+        .job-header {
+            border-left: 4px solid #4f46e5;
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .company {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #111827;
+        }
+
+        .position {
+            font-size: 1.25rem;
+            color: #4f46e5;
+            font-weight: 600;
+            margin-top: 0.25rem;
+        }
+
+        .duration {
+            color: #6b7280;
+            margin-top: 0.25rem;
+        }
+
+        .responsibilities {
+            margin-top: 1rem;
+            padding-left: 1.5rem;
+        }
+
+        .responsibilities li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+            color: #374151;
+        }
+
+        .responsibilities li::marker {
+            color: #4f46e5;
+        }
+
+        /* Earlier positions */
+        .job-compact {
+            border-left: 4px solid #9ca3af;
+            padding-left: 1.5rem;
+        }
+
+        .job-compact .company {
+            font-size: 1.25rem;
+        }
+
+        .job-compact .position {
+            font-size: 1.125rem;
+            color: #374151;
+        }
+
+        .job-compact p {
+            color: #374151;
+            margin-top: 0.75rem;
+        }
+
+        /* Education */
+        .education-item {
+            margin-bottom: 1.5rem;
+            padding: 1.5rem;
+            background: linear-gradient(to right, #eef2ff, #ede9fe);
+            border-left: 4px solid #4f46e5;
+            border-radius: 0.5rem;
+        }
+
+        .degree {
+            font-weight: 700;
+            color: #111827;
+            font-size: 1.25rem;
+        }
+
+        .school {
+            color: #4f46e5;
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+
+        .year {
+            color: #6b7280;
+            margin-top: 0.25rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .subtitle {
+                font-size: 1.25rem;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+
+            section {
+                padding: 1.5rem;
+            }
+
+            .expertise-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            header {
+                background: #4f46e5;
+            }
+
+            section {
+                box-shadow: none;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>JING ZHANG</h1>
+            <div class="subtitle">AI Hardware System & Infrastructure Engineer</div>
+            <div class="contact-info">
+                <a href="mailto:Jzhang82119@gmail.com">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                    Jzhang82119@gmail.com
+                </a>
+                <span style="opacity: 0.7;">•</span>
+                <a href="tel:512-348-8589">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                    512-348-8589
+                </a>
+            </div>
+        </header>
+
+        <!-- Professional Summary -->
+        <section>
+            <h2>Professional Summary</h2>
+            <p class="summary">
+                Experienced Hardware AI Systems Engineer with expertise in GPU acceleration, Networking, and ML/DL. Proven ability to optimize AI system performance, design scalable AI infrastructure, and debug hardware/software issues. Strong background in AI accelerators (AMD, NVIDIA GPUs) and NIC with a track record of delivering high-performance solutions for large-scale deployments.
+            </p>
+        </section>
+
+        <!-- Core Expertise -->
+        <section>
+            <h2>Core Expertise</h2>
+            <div class="expertise-grid">
+                <div class="expertise-item">AI System Optimization & Infrastructure</div>
+                <div class="expertise-item">Hardware Accelerators (GPUs, AI Chips)</div>
+                <div class="expertise-item">Machine Learning (PyTorch)</div>
+                <div class="expertise-item">HPC & Distributed Systems</div>
+                <div class="expertise-item">Performance Tuning & Benchmarking (MLPerf)</div>
+                <div class="expertise-item">SW/HW Co-Design & Debugging</div>
+                <div class="expertise-item">Technical Leadership & Mentorship</div>
+                <div class="expertise-item">Ethernet, InfiniBand, GPUDirect</div>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skill-item">
+                <strong>Programming:</strong> C, Python, Shell Scripting
+            </div>
+            <div class="skill-item">
+                <strong>Operating Systems:</strong> Linux (Expert), Windows
+            </div>
+            <div class="skill-item">
+                <strong>Technologies:</strong> AI Accelerators, PCIe, Ethernet, InfiniBand, I2C, GPU
+            </div>
+            <div class="skill-item">
+                <strong>Certifications:</strong> MCSE (Microsoft), CCNA (Cisco), RHCE (Redhat), Deep Learning (Udacity), InfiniBand (Mellanox), Accelerated Data Science with RAPIDS (NVIDIA)
+            </div>
+        </section>
+
+        <!-- Professional Experience -->
+        <section>
+            <h2>Professional Experience</h2>
+
+            <!-- Meta -->
+            <div class="job">
+                <div class="job-header">
+                    <div class="company">Meta</div>
+                    <div class="position">Lead Hardware System Engineer</div>
+                    <div class="duration">May 2025 - Present</div>
+                </div>
+                <ul class="responsibilities">
+                    <li>Lead ODM validation in EVT/DVT/PVT phase, supporting issue triage and debugging, and collaborating with external vendors to resolve complex project issues</li>
+                    <li>Create technical documentation for both external and internal alignment and communications</li>
+                    <li>Define test and integration strategies for compute and scale-up/scale-out network for internal MTIA and NVIDIA platform</li>
+                    <li>Design software tools to standardize and automate validation and diagnosis on performance, function, and reliability</li>
+                </ul>
+            </div>
+
+            <!-- AMD -->
+            <div class="job">
+                <div class="job-header">
+                    <div class="company">AMD</div>
+                    <div class="position">Data Center GPU Lead Platform Application Engineer</div>
+                    <div class="duration">April 2024 - May 2025</div>
+                </div>
+                <ul class="responsibilities">
+                    <li>Supported customers through architecture to production, full lifecycle development</li>
+                    <li>Collaborated with cross-functional teams to triage and resolve technical issues for customers using AMD GPU products</li>
+                    <li>GPU system optimization for AI/ML workloads, improving inference/training efficiency on AMD GPUs</li>
+                    <li>Provided technical guidance on AI infrastructure for large-scale deployments</li>
+                </ul>
+            </div>
+
+            <!-- Microsoft -->
+            <div class="job">
+                <div class="job-header">
+                    <div class="company">Microsoft</div>
+                    <div class="position">Senior Hardware System Engineer</div>
+                    <div class="duration">June 2022 - April 2024</div>
+                </div>
+                <ul class="responsibilities">
+                    <li>Led SW/HW validation and debug efforts for NVIDIA H100 AI platforms in Azure Cloud</li>
+                    <li>Optimized GPU server performance for large-scale AI workloads</li>
+                    <li>Defined test methodologies and benchmarks for large-scale AI systems</li>
+                    <li>Worked cross-functionally with ODM, BIOS, RAS, BMC, OS, and automation teams to deliver high-quality GPU servers</li>
+                </ul>
+            </div>
+
+            <!-- ZT Systems -->
+            <div class="job">
+                <div class="job-header">
+                    <div class="company">ZT Systems</div>
+                    <div class="position">Solution & Performance System Engineer</div>
+                    <div class="duration">August 2020 - June 2022</div>
+                </div>
+                <ul class="responsibilities">
+                    <li>SME for GPU acceleration and HPC performance optimization</li>
+                    <li>Led scalability and performance testing for AI infrastructure with multi-GPU platforms (A100, MI200, Xilinx U250)</li>
+                    <li>Developed benchmarking methodologies using MLPerf, GPUDirect, and NCCL</li>
+                    <li>Drove the bring-up and optimization of AMD GPU ROCm and RCCL stack</li>
+                </ul>
+            </div>
+
+            <!-- Dell -->
+            <div class="job">
+                <div class="job-header">
+                    <div class="company">Dell</div>
+                    <div class="position">Principal Server System Engineer</div>
+                    <div class="duration">January 2016 - August 2020</div>
+                </div>
+                <ul class="responsibilities">
+                    <li>Designed and optimized x86-based AI systems, debugging PCIe, networking, and accelerator issues</li>
+                    <li>Developed machine learning benchmarks for GPU training/inference (MLPerf, NLP, Image Processing)</li>
+                    <li>Led technical training sessions on PCIe and ML, educating 50+ engineers</li>
+                    <li>Contributed to SmartNIC, AI accelerator, and HPC infrastructure evaluations</li>
+                </ul>
+            </div>
+
+            <!-- Earlier Positions -->
+            <div class="job job-compact">
+                <div class="company">National Oilwell Varco</div>
+                <div class="position">Embedded System Engineer</div>
+                <div class="duration">June 2014 - December 2015</div>
+                <p>Developed FPGA/CPLD hardware acceleration solutions for industrial applications</p>
+            </div>
+
+            <div class="job job-compact">
+                <div class="company">Global Shop Solutions</div>
+                <div class="position">System Engineer</div>
+                <div class="duration">June 2010 - June 2014</div>
+                <p>Optimized server infrastructure and networking for high-performance workloads</p>
+            </div>
+
+            <div class="job job-compact">
+                <div class="company">Network Box</div>
+                <div class="position">System Engineer</div>
+                <div class="duration">April 2009 - June 2010</div>
+                <p>Developed Linux automation scripts for performance analysis</p>
+            </div>
+
+            <div class="job job-compact">
+                <div class="company">University of Alabama, Huntsville</div>
+                <div class="position">Research & Teaching Assistant</div>
+                <div class="duration">August 2006 - December 2008</div>
+                <p>Conducted research in FPGA-based AI acceleration and Design for Test (DFT)</p>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section>
+            <h2>Education</h2>
+            <div class="education-item">
+                <div class="degree">Master of Science in Electrical Engineering</div>
+                <div class="school">University of Alabama, Huntsville</div>
+                <div class="year">2006 - 2008</div>
+            </div>
+            <div class="education-item">
+                <div class="degree">Bachelor of Science in Computer Engineering</div>
+                <div class="school">Beijing University of Posts and Telecommunications</div>
+                <div class="year">2000 - 2005</div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
